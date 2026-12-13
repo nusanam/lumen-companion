@@ -37,7 +37,8 @@ void main() {
     ..writeln('|---|---|---|---|');
   final missing = <String>[];
   for (final (id, _, status, risk) in reqs) {
-    final tests = (testsById[id] ?? []).toSet().join(', ');
+    // Sorted so the table is identical on every OS (listSync order varies).
+    final tests = ((testsById[id] ?? []).toSet().toList()..sort()).join(', ');
     out.writeln(
       '| $id | $status | $risk | ${tests.isEmpty ? '**none**' : tests} |',
     );

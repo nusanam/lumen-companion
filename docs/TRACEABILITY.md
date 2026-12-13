@@ -3,7 +3,7 @@
 | Requirement | Status | Risk | Tests |
 |---|---|---|---|
 | REQ-PKT-01 | Implemented |  | packet_decoder_test.dart |
-| REQ-PKT-02 | Implemented | HAZ-01 | packet_decoder_test.dart, crc16_test.dart |
+| REQ-PKT-02 | Implemented | HAZ-01 | crc16_test.dart, packet_decoder_test.dart |
 | REQ-PKT-03 | Implemented | HAZ-01 | packet_decoder_test.dart |
 | REQ-PKT-04 | Implemented | HAZ-02 | packet_decoder_test.dart |
 | REQ-PKT-05 | Implemented | HAZ-03 | packet_decoder_test.dart, simulator_test.dart |
